@@ -1,0 +1,16 @@
+id,customer_id,address,city,province,created_at
+1,1,Jalan Mawar V RT 1/RW 2,Bekasi,Jawa Barat,2026-03-01 14:24:40.012
+2,3,Jl Ababil Indah,Tangerang Selatan,Jawa Barat,2026-03-01 14:24:40.012
+3,4,Jl. Kemang Raya 1 No 3,JAKARTA PUSAT,DKI Jakarta,2026-03-01 14:24:40.012
+4,6,Astra Tower Jalan Yos Sudarso 12,Jakarta Utara,DKI Jakarta,2026-03-01 14:24:40.012
+5,2,Jalan Melati 10,Depok,Jawa Barat,2026-03-02 10:22:33.012
+6,5,Jl Kenanga 5,Tangerang Selatan,Jawa Barat,2026-03-02 11:33:44.002
+7,7,Jalan Anggrek 7,Bogor,Jawa Barat,2026-03-03 09:44:55.003
+8,8,Jl Dahlia 12,Bekasi,Jawa Barat,2026-03-03 10:55:22.001
+9,9,Jl Mawar 22,Jakarta Selatan,DKI Jakarta,2026-03-04 12:11:33.001
+10,10,Jalan Kamboja 5,Tangerang Selatan,Jawa Barat,2026-03-04 13:22:44.002
+11,11,Jalan Teratai 9,Bekasi,Jawa Barat,2026-03-05 14:33:55.003
+12,12,Jl Melur 2,Depok,Jawa Barat,2026-03-05 15:44:11.001
+13,13,Jalan Sakura 1,Bogor,Jawa Barat,2026-03-06 09:12:22.012
+14,14,Jl Bougenville 4,Jakarta Timur,DKI Jakarta,2026-03-06 10:22:33.001
+15,15,Jalan Camelia 7,Jakarta Barat,DKI Jakarta,2026-03-07 11:33:44.002
